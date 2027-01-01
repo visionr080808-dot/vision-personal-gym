@@ -535,6 +535,9 @@ export default function Home() {
 
             <Reveal delay={0.1}>
               <div className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row sm:flex-wrap">
+                <BtnFill href="/trial" variant="light" full>
+                  Webで体験予約する
+                </BtnFill>
                 <BtnFill
                   href={site.line}
                   external
