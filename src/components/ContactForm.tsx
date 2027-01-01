@@ -21,7 +21,7 @@ export function ContactForm() {
   };
 
   const fieldCls =
-    "mt-2 w-full border border-white/25 bg-white/[0.04] px-4 py-3 text-sm text-white placeholder:text-white/35 focus:border-white focus:bg-white/[0.07] focus:outline-none transition-colors";
+    "mt-2 w-full border border-white bg-white px-4 py-3 text-sm text-text placeholder:text-text/35 focus:outline-none focus:ring-2 focus:ring-white/50 transition-shadow";
 
   return (
     <form onSubmit={handleSubmit} className="mx-auto mt-14 max-w-xl text-left">
@@ -70,7 +70,7 @@ export function ContactForm() {
         className={`group mt-8 inline-flex w-full items-center justify-center gap-3 px-9 py-4 text-xs font-medium tracking-[0.15em] transition-colors sm:w-auto ${
           canSubmit
             ? "cursor-pointer bg-white text-text hover:bg-white/90"
-            : "cursor-not-allowed border border-white/25 bg-transparent text-white/40"
+            : "cursor-not-allowed bg-white text-text/40"
         }`}
       >
         メールで送信する
